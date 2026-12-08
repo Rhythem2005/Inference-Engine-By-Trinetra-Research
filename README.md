@@ -1,6 +1,6 @@
 # KAAL-304M Inference Engine
 
-KAAL-304M is an experimental language model developed by Trinetra AI Research. This repository contains its local PyTorch inference engine, HTTP API, and browser chat. For model architecture, training statistics, and evaluation, visit the [Trinetra AI Research website](https://trinetra-research.vercel.app/).
+KAAL-304M is an experimental language model developed by Trinetra AI Research. This repository contains its local PyTorch inference engine, HTTP API, and browser chat. For model architecture, training statistics etc, visit the [Trinetra AI Research website](https://trinetra-research.vercel.app/).
 
 ## Quick Start
 
