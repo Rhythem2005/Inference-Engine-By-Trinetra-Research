@@ -1,7 +1,20 @@
-# Reporting a security issue
+# Security Policy
 
-Use **Security → Report a vulnerability** on GitHub when private vulnerability reporting is enabled. If the option is unavailable, ask for a private reporting channel through the [Trinetra AI Research website](https://trinetra-research.vercel.app/). Keep sensitive details out of public issues and pull requests.
+## Reporting a Vulnerability
 
-Include the affected version or commit, your platform, what you observed, and any steps that help reproduce the issue. Remove credentials, personal data, prompts, and private model files from anything you share.
+If you discover a security vulnerability, please report it privately through GitHub's **Security → Report a vulnerability** feature.
 
-The browser and API are intended for local use. The API has no authentication. Keep both services bound to loopback and use matching model files from a trusted source.
+If private vulnerability reporting is unavailable, request a private reporting channel through the [Trinetra Research website](https://trinetra-research.vercel.app/).
+
+Please include:
+
+- Affected version or commit.
+- Description of the vulnerability.
+- Steps to reproduce the issue.
+- Potential security impact.
+
+Do not disclose vulnerabilities through public issues or pull requests. Remove credentials, personal information and confidential data from your report.
+
+## Responsible Disclosure
+
+Please allow sufficient time for investigation and remediation before publicly disclosing a vulnerability.
